@@ -137,7 +137,7 @@ The application uses AWS cloud infrastructure to support deployment, traffic man
 
 | [2520030189] | [Akshaya] |
 | [2520030211] | [Bhaarathi] |
-| [2520030156] | [Pravalika] |
+| [2520030402] | [Pravalika] |
 
 ## 📌 Conclusion
 
