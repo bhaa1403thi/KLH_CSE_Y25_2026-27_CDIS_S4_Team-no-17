@@ -1,3 +1,19 @@
+**👨‍💻 Project Team**
+
+Cloud Computing – Project [17]
+
+**Team Details**
+
+2520030189-A. Akshaya
+
+2520030211-Y.Bhaarathi
+
+2520030402-R.Pravalika
+
+**Guide Details**
+
+Dr.V.Sireesha
+
 **🎓 Cloud-Based Student Placement and Recruitment Management Portal**
 
 A cloud-based student placement and recruitment management platform designed to simplify campus placement activities, improve coordination between students, placement officers, and recruiters, and demonstrate scalable cloud deployment using AWS and Docker.
@@ -237,22 +253,6 @@ Video interview integration.
 Automated CI/CD pipeline using GitHub Actions.
 
 Infrastructure provisioning using Terraform.
-
-**👨‍💻 Project Team**
-
-Cloud Computing – Project [17]
-
-**Team Details**
-
-2520030189-Alluru Akshaya
-
-2520030211-Y.Bhaarathi
-
-2520030402-R.Pravalika
-
-**Guide Details**
-
-Dr.V.Sireesha
 
 **📌 Conclusion**
 
