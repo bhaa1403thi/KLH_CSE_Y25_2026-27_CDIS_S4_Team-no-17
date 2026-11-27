@@ -135,11 +135,9 @@ The application uses AWS cloud infrastructure to support deployment, traffic man
 
 **Cloud Computing – Project [Your Project Number]**
 
-| **Student ID** | **Name** |
-|---|---|
-| [Student ID] | [Student Name] |
-| [Student ID] | [Student Name] |
-| [Student ID] | [Student Name] |
+| [2520030189] | [Akshaya] |
+| [2520030211] | [Bhaarathi] |
+| [2520030156] | [Pravalika] |
 
 ## 📌 Conclusion
 
