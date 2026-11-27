@@ -1,8 +1,8 @@
-🎓 Cloud-Based Student Placement and Recruitment Management Portal
+**🎓 Cloud-Based Student Placement and Recruitment Management Portal**
 
 A cloud-based student placement and recruitment management platform designed to simplify campus placement activities, improve coordination between students, placement officers, and recruiters, and demonstrate scalable cloud deployment using AWS and Docker.
 
-📌 About the Project
+**📌 About the Project**
 
 The Cloud-Based Student Placement and Recruitment Management Portal provides a common online platform for students, placement officers, and recruiters to manage and coordinate campus recruitment activities.
 
@@ -16,7 +16,7 @@ The system aims to reduce manual paperwork, avoid scattered communication, and m
 
 The project demonstrates how AWS cloud services and Docker can be integrated to build a scalable, accessible, and manageable application infrastructure.
 
-✨ Features
+**✨ Features**
 
 Student Features
 
@@ -76,7 +76,7 @@ Applications follow a structured recruitment lifecycle:
 
 Applied → Under Review → Shortlisted → Interview Scheduled → Selected / Rejected
 
-🛠️ Technologies & Cloud Services
+**🛠️ Technologies & Cloud Services**
 
 Technology / Service
 
@@ -122,11 +122,11 @@ Amazon CloudWatch
 
 Monitoring and logging
 
-☁️ Cloud Architecture
+**☁️ Cloud Architecture**
 
 The application uses AWS cloud infrastructure to support application hosting, secure data storage, traffic management, scalability, and monitoring.
 
-Architecture Flow:
+**Architecture Flow:**
 
       Students / Placement Officers / Recruiters
                          |
@@ -152,7 +152,7 @@ Architecture Flow:
               Amazon VPC
          (Public & Private Subnets)
 
-AWS Services Used
+**AWS Services Used**
 
 Amazon VPC: Provides an isolated networking environment for application resources.
 
@@ -172,7 +172,7 @@ AWS IAM: Manages access permissions for AWS resources.
 
 Amazon CloudWatch: Monitors infrastructure performance and collects application logs and metrics.
 
-🔄 Application Workflow
+**🔄 Application Workflow**
 
 Students, placement officers, and recruiters access the portal through the internet.
 
@@ -194,7 +194,7 @@ Placement officers coordinate recruitment activities and monitor application pro
 
 Students can track their application and selection status through the portal.
 
-🎯 Project Objectives
+**🎯 Project Objectives**
 
 Simplify and organize the institutional campus placement process.
 
@@ -220,7 +220,7 @@ Provide centralized resume and document storage using Amazon S3.
 
 Monitor application and infrastructure health using Amazon CloudWatch.
 
-🚀 Future Enhancements
+**🚀 Future Enhancements**
 
 Automated email and SMS notifications for placement updates.
 
@@ -238,7 +238,7 @@ Automated CI/CD pipeline using GitHub Actions.
 
 Infrastructure provisioning using Terraform.
 
-👨‍💻 Project Team
+**👨‍💻 Project Team**
 
 Cloud Computing – Project [17]
 
@@ -254,7 +254,7 @@ Cloud Computing – Project [17]
 
 Dr.V.Sireesha
 
-📌 Conclusion
+**📌 Conclusion**
 
 The Cloud-Based Student Placement and Recruitment Management Portal provides a centralized digital solution for managing institutional placement activities and improving coordination between students, placement officers, and recruiters.
 
