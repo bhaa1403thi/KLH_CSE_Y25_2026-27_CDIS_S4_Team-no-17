@@ -133,11 +133,16 @@ The application uses AWS cloud infrastructure to support deployment, traffic man
 
 ## 👨‍💻 Project Team
 
-**Cloud Computing – Project [Your Project Number]**
-
+**Cloud Computing – Project [17]**
+**Team Details**
 | [2520030189] | [Akshaya] |
+
 | [2520030211] | [Bhaarathi] |
+
 | [2520030402] | [Pravalika] |
+
+**Guide Details**
+Dr.V.Sireesha
 
 ## 📌 Conclusion
 
